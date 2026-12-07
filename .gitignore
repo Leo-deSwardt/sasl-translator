@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+
+# Recordings and generated data (photos of people's hands stay private)
+data/
+dataset/
+runs/
+results/
+
+# Model weights (train your own) and 3D letter models
+*.pt
+assets/letters/*.glb
